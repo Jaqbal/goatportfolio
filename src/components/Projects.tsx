@@ -9,28 +9,28 @@ const PROJECTS = [
   // ... keeping your PROJECTS array here exactly as it was ...
   {
     num: '1',
-    title: 'Scissor',
+    title: 'The Scissor',
     category: 'Full-Stack App',
     tags: ['React', 'Convex'],
     link: 'https://alt-scissor-9jpflpuvu-jaqbals-projects.vercel.app/',
   },
   {
     num: '2',
-    title: 'Corporate',
+    title: 'The Corporate',
     category: 'Dynamic SPA',
     tags: ['Typescript', 'Three js'],
     link: 'https://corporate-fmcg-ejfach3gn-jaqbals-projects.vercel.app/',
   },
    {
     num: '3',
-    title: 'Vue Tasker',
+    title: 'The Tasker',
     category: 'State Management',
     tags: ['Vue.js', 'Vite'],
     link: 'https://jaqbal-alt-vue-todo.netlify.app/',
   },
   {
     num: '4',
-    title: 'Vue Blogger',
+    title: 'The Blogger',
     category: 'Dynamic SPA',
     tags: ['Vue.js', 'Router'],
     link: 'https://jaqbal-alt-vue-router.netlify.app/',
